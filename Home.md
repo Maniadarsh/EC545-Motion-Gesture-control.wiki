@@ -1,9 +1,11 @@
 Welcome to the EC545-Motion-Gesture-control wiki!
 # Arduino
-## Tutorials
+## Getting Start with UNO
+https://www.arduino.cc/en/Guide/ArduinoUno
 ## Examples
 ## Programming Reference
 ## Schematic
+https://www.arduino.cc/en/uploads/Main/arduino-uno-schematic.pdf
 
 # Datasheet
 ## RF Wireless Module
