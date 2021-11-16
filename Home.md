@@ -23,6 +23,13 @@ https://www.nordicsemi.com/products/nrf24-series
 | 7 | MISO|
 | 8 | IRQ | 
 
+|Name|Pin | Pin | Name|
+|----|----|-----|-----|
+| GND | 1 |  2  | VDD |
+| CE  | 3 |  4  | CSN | 
+| SCK | 5 |  6  | MOSI| 
+| MISO| 7 |  8  | IRQ | 
+
 
 
 ## Accelerometer & Gyrometer
