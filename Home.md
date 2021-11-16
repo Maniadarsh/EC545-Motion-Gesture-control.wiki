@@ -12,14 +12,16 @@ https://www.arduino.cc/en/uploads/Main/arduino-uno-schematic.pdf
 ## RF Wireless Module
 https://www.nordicsemi.com/products/nrf24-series
 ### Jumper Pin Definition
-Pin 1 GND  <\br>
-Pin 2 VDD  <\br>
-Pin 3 CE   <\br>
-Pin 4 CSN  <\br>
-Pin 5 SCK  <\br>
-Pin 6 MOSI <\br>
-Pin 7 MISO <\br>
-Pin 8 IRQ  <\br>
+|Pin|Name|
+----------
+| 1 | GND | 
+| 2 | VDD | 
+| 3 | CE  | 
+| 4 | CSN | 
+| 5 | SCK | 
+| 6 | MOSI| 
+| 7 | MISO|
+| 8 | IRQ | 
 
 
 
