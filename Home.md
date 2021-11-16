@@ -12,16 +12,6 @@ https://www.arduino.cc/en/uploads/Main/arduino-uno-schematic.pdf
 ## RF Wireless Module
 https://www.nordicsemi.com/products/nrf24-series
 ### Jumper Pin Definition
-|Pin|Name |
-|---|-----|
-| 1 | GND | 
-| 2 | VDD | 
-| 3 | CE  | 
-| 4 | CSN | 
-| 5 | SCK | 
-| 6 | MOSI| 
-| 7 | MISO|
-| 8 | IRQ | 
 
 |Name|Pin | Pin | Name|
 |----|----|-----|-----|
@@ -49,4 +39,10 @@ Once downloaded, just extract the content of the zip files inside your [Arduino-
 This tutorial uses 4 - 8x8 led arrays, we will have to modify the sample code to suit our requirements.
 
 
-
+|Pin| Name|
+|---|----|
+|1|VCC|
+|2|GND|
+|3|DIN/DOUT|
+|4|CS|
+|5|CLK|
