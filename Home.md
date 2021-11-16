@@ -26,6 +26,7 @@ Download the LedControl library created by Eberhard Fahle here: https://github.c
 
 Once downloaded, just extract the content of the zip files inside your [Arduino-->libraries] folder.
 
+This tutorial uses 4 - 8x8 led arrays, we will have to modify the sample code to suit our requirements.
 
 
 
