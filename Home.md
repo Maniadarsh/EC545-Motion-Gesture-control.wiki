@@ -4,6 +4,7 @@ Welcome to the EC545-Motion-Gesture-control wiki!
 https://www.arduino.cc/en/Guide/ArduinoUno
 ## Examples
 ## Programming Reference
+https://www.arduino.cc/reference/en/
 ## Schematic
 https://www.arduino.cc/en/uploads/Main/arduino-uno-schematic.pdf
 
