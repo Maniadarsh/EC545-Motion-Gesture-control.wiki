@@ -12,8 +12,8 @@ https://www.arduino.cc/en/uploads/Main/arduino-uno-schematic.pdf
 ## RF Wireless Module
 https://www.nordicsemi.com/products/nrf24-series
 ### Jumper Pin Definition
-|Pin|Name|
-----------
+|Pin|Name |
+|---|-----|
 | 1 | GND | 
 | 2 | VDD | 
 | 3 | CE  | 
