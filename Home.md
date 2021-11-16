@@ -11,6 +11,17 @@ https://www.arduino.cc/en/uploads/Main/arduino-uno-schematic.pdf
 # Datasheet and Example
 ## RF Wireless Module
 https://www.nordicsemi.com/products/nrf24-series
+### Jumper Pin Definition
+Pin 1 GND  <\br>
+Pin 2 VDD  <\br>
+Pin 3 CE   <\br>
+Pin 4 CSN  <\br>
+Pin 5 SCK  <\br>
+Pin 6 MOSI <\br>
+Pin 7 MISO <\br>
+Pin 8 IRQ  <\br>
+
+
 
 ## Accelerometer & Gyrometer
 https://mschoeffler.com/2017/10/05/tutorial-how-to-use-the-gy-521-module-mpu-6050-breakout-board-with-the-arduino-uno/
