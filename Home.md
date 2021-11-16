@@ -15,8 +15,6 @@ https://www.arduino.cc/en/uploads/Main/arduino-uno-schematic.pdf
 https://mschoeffler.com/2017/10/05/tutorial-how-to-use-the-gy-521-module-mpu-6050-breakout-board-with-the-arduino-uno/
 
 https://github.com/jrowberg/i2cdevlib/tree/master/Arduino/MPU6050
-
-https://github.com/jrowberg/i2cdevlib/tree/master/Arduino/MPU6050
 ## LED array
 
 
