@@ -20,7 +20,12 @@ https://github.com/jrowberg/i2cdevlib/tree/master/Arduino/MPU6050
 
 https://www.instructables.com/User-Manual-MAX7219-Dot-Matrix-4-in-1/
 
-https://github.com/wayoda/LedControl/releases
+Download this sample source code and open it in your Arduino IDE
+
+Download the LedControl library created by Eberhard Fahle here: https://github.com/wayoda/LedControl/releases
+
+Once downloaded, just extract the content of the zip files inside your [Arduino-->libraries] folder.
+
 
 
 
