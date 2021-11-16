@@ -17,5 +17,7 @@ https://mschoeffler.com/2017/10/05/tutorial-how-to-use-the-gy-521-module-mpu-605
 https://github.com/jrowberg/i2cdevlib/tree/master/Arduino/MPU6050
 ## LED array
 
+https://www.instructables.com/User-Manual-MAX7219-Dot-Matrix-4-in-1/
+
 
 
