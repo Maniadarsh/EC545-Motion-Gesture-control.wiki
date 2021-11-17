@@ -1,4 +1,8 @@
 Welcome to the EC545-Motion-Gesture-control wiki!
+# Lab Resource
+ECE PHO105: Electronics Laboratory
+https://www.bu.edu/eng/departments/ece/resourcesforcurrentstudent/instructionallaboratories/pho105-electronics-laboratory/
+
 # Arduino
 ## Getting Start with UNO
 https://www.arduino.cc/en/Guide/ArduinoUno
