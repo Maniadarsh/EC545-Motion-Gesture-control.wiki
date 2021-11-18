@@ -32,6 +32,8 @@ https://mschoeffler.com/2017/10/05/tutorial-how-to-use-the-gy-521-module-mpu-605
 https://github.com/jrowberg/i2cdevlib/tree/master/Arduino/MPU6050
 
 http://www.geekmomprojects.com/gyroscopes-and-accelerometers-on-a-chip/
+
+https://playground.arduino.cc/Main/MPU-6050/#sketch
 ## LED array
 
 https://www.instructables.com/User-Manual-MAX7219-Dot-Matrix-4-in-1/
