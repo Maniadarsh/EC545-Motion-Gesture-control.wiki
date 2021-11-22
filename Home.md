@@ -15,6 +15,7 @@ https://www.arduino.cc/en/uploads/Main/arduino-uno-schematic.pdf
 # Datasheet and Example
 ## RF Wireless Module
 https://randomnerdtutorials.com/nrf24l01-2-4ghz-rf-transceiver-module-with-arduino/
+
 https://github.com/PaulStoffregen/RadioHead/blob/master/RH_NRF24.h
 ### Jumper Pin Definition
 
@@ -25,23 +26,16 @@ https://github.com/PaulStoffregen/RadioHead/blob/master/RH_NRF24.h
 | SCK | 5 |  6  | MOSI| 
 | MISO| 7 |  8  | IRQ | 
 
-Arduino      Sparkfun WRL-00691
-
-///                 5V-----------VCC   (3.3V to 7V in)
-
-///             pin D8-----------CE    (chip enable in)
-
-///          SS pin D10----------CSN   (chip select in)
-
-///         SCK pin D13----------SCK   (SPI clock in)
-
-///        MOSI pin D11----------SDI   (SPI Data in)
-
-///        MISO pin D12----------SDO   (SPI data out)
-
-///                              IRQ   (Interrupt output, not connected)
-
-///                 GND----------GND   (ground in)
+|Arduino|Sparkfun WRL-00691|
+|----|----|
+|5V|VCC   (3.3V to 7V in)|
+|pin D8|CE    (chip enable in)|
+|SS pin D10|CSN   (chip select in)|
+|SCK pin D13|SCK   (SPI clock in)|
+|MOSI pin D11|SDI   (SPI Data in)|
+|MISO pin D12|SDO   (SPI data out)|
+| |IRQ   (Interrupt output, not connected)|
+|GND|GND   (ground in)|
 
 #define RH_NRF24_MAX_PAYLOAD_LEN 32
 
