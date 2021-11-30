@@ -51,6 +51,10 @@ https://github.com/jrowberg/i2cdevlib/tree/master/Arduino/MPU6050
 http://www.geekmomprojects.com/gyroscopes-and-accelerometers-on-a-chip/
 
 https://playground.arduino.cc/Main/MPU-6050/#sketch
+
+http://blog.tkjelectronics.dk/2012/09/a-practical-approach-to-kalman-filter-and-how-to-implement-it/
+Kalman filter details
+
 ## LED array
 
 https://www.instructables.com/User-Manual-MAX7219-Dot-Matrix-4-in-1/
