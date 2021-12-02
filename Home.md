@@ -76,4 +76,4 @@ This tutorial uses 4 - 8x8 led arrays, we will have to modify the sample code to
 |4|CS|
 |5|CLK|
 ## FreeRTOS Arduino Porting
-(Here)[https://github.com/feilipu/Arduino_FreeRTOS_Library]
+[Here](https://github.com/feilipu/Arduino_FreeRTOS_Library)
